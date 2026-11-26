@@ -1,0 +1,127 @@
+﻿location_name,listing_label,listing_type,visible_card_text,profile_url,source_url,source_name
+Los Santos,Los Santos,featured_location_card,Los Santos Las Venturas San Fierro,https://grandtheftauto.world/locations/los-santos,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Las Venturas,Las Venturas,featured_location_card,Los Santos Las Venturas San Fierro,https://grandtheftauto.world/locations/las-venturas,https://grandtheftauto.world/locations,GrandTheftAuto.World
+San Fierro,San Fierro,featured_location_card,Los Santos Las Venturas San Fierro,https://grandtheftauto.world/locations/san-fierro,https://grandtheftauto.world/locations,GrandTheftAuto.World
+San Andreas,San Andreas,text_link_or_hierarchy,San Andreas,https://grandtheftauto.world/locations/san-andreas,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Del Perro District · GTA V,Del Perro District · GTA V,featured_child_card,Del Perro District · GTA V Ganton District · GTA: San Andreas Rockford Hills District · GTA V Vespucci Beach District · GTA V Vinewood District · GTA V,https://grandtheftauto.world/locations/del-perro,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ganton District · GTA: San Andreas,Ganton District · GTA: San Andreas,featured_child_card,Ganton District · GTA: San Andreas,https://grandtheftauto.world/locations/ganton,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Rockford Hills District · GTA V,Rockford Hills District · GTA V,featured_child_card,Rockford Hills District · GTA V,https://grandtheftauto.world/locations/rockford-hills,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Vespucci Beach District · GTA V,Vespucci Beach District · GTA V,featured_child_card,Vespucci Beach District · GTA V,https://grandtheftauto.world/locations/vespucci-beach,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Vinewood District · GTA V,Vinewood District · GTA V,featured_child_card,Vinewood District · GTA V,https://grandtheftauto.world/locations/vinewood,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Blackfield,Blackfield,text_link_or_hierarchy,Blackfield,https://grandtheftauto.world/locations/blackfield,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Creek,Creek,text_link_or_hierarchy,Creek,https://grandtheftauto.world/locations/creek,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Linden Side,Linden Side,text_link_or_hierarchy,Linden Side,https://grandtheftauto.world/locations/linden-side,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Old Venturas Strip,Old Venturas Strip,text_link_or_hierarchy,Old Venturas Strip,https://grandtheftauto.world/locations/old-venturas-strip,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Pilgrim,Pilgrim,text_link_or_hierarchy,Pilgrim,https://grandtheftauto.world/locations/pilgrim,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Prickle Pine,Prickle Pine,text_link_or_hierarchy,Prickle Pine,https://grandtheftauto.world/locations/prickle-pine,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Randolph Industrial Estate,Randolph Industrial Estate,text_link_or_hierarchy,Randolph Industrial Estate,https://grandtheftauto.world/locations/randolph-industrial-estate,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Redsands East,Redsands East,text_link_or_hierarchy,Redsands East,https://grandtheftauto.world/locations/redsands-east,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Redsands West,Redsands West,text_link_or_hierarchy,Redsands West,https://grandtheftauto.world/locations/redsands-west,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Roca Escalante,Roca Escalante,text_link_or_hierarchy,Roca Escalante,https://grandtheftauto.world/locations/roca-escalante,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Rockshore East,Rockshore East,text_link_or_hierarchy,Rockshore East,https://grandtheftauto.world/locations/rockshore-east,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Rockshore West,Rockshore West,text_link_or_hierarchy,Rockshore West,https://grandtheftauto.world/locations/rockshore-west,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Spinybed,Spinybed,text_link_or_hierarchy,Spinybed,https://grandtheftauto.world/locations/spinybed,https://grandtheftauto.world/locations,GrandTheftAuto.World
+The Strip,The Strip,text_link_or_hierarchy,The Strip,https://grandtheftauto.world/locations/the-strip,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Whitewood Estates,Whitewood Estates,text_link_or_hierarchy,Whitewood Estates,https://grandtheftauto.world/locations/whitewood-estates,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Greenglass College,Greenglass College,text_link_or_hierarchy,Greenglass College,https://grandtheftauto.world/locations/greenglass-college,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Liberty City,Liberty City,text_link_or_hierarchy,Liberty City,https://grandtheftauto.world/locations/liberty-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Algonquin District · GTA IV,Algonquin District · GTA IV,featured_child_card,Algonquin District · GTA IV Star Junction District · GTA IV Middle Park Landmark · GTA IV Bohan District · GTA IV Broker District · GTA IV,https://grandtheftauto.world/locations/algonquin,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Star Junction District · GTA IV,Star Junction District · GTA IV,featured_child_card,Star Junction District · GTA IV,https://grandtheftauto.world/locations/star-junction,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Middle Park Landmark · GTA IV,Middle Park Landmark · GTA IV,featured_child_card,Middle Park Landmark · GTA IV,https://grandtheftauto.world/locations/middle-park,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Bohan District · GTA IV,Bohan District · GTA IV,featured_child_card,Bohan District · GTA IV,https://grandtheftauto.world/locations/bohan,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Broker District · GTA IV,Broker District · GTA IV,featured_child_card,Broker District · GTA IV,https://grandtheftauto.world/locations/broker,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Castle Garden City,Castle Garden City,text_link_or_hierarchy,Castle Garden City,https://grandtheftauto.world/locations/castle-garden-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Castle Gardens,Castle Gardens,text_link_or_hierarchy,Castle Gardens,https://grandtheftauto.world/locations/castle-gardens,https://grandtheftauto.world/locations,GrandTheftAuto.World
+City Hall,City Hall,text_link_or_hierarchy,City Hall,https://grandtheftauto.world/locations/city-hall,https://grandtheftauto.world/locations,GrandTheftAuto.World
+East Holland,East Holland,text_link_or_hierarchy,East Holland,https://grandtheftauto.world/locations/east-holland,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Easton,Easton,text_link_or_hierarchy,Easton,https://grandtheftauto.world/locations/easton,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Fishmarket North,Fishmarket North,text_link_or_hierarchy,Fishmarket North,https://grandtheftauto.world/locations/fishmarket-north,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Fishmarket South,Fishmarket South,text_link_or_hierarchy,Fishmarket South,https://grandtheftauto.world/locations/fishmarket-south,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Hatton Gardens,Hatton Gardens,text_link_or_hierarchy,Hatton Gardens,https://grandtheftauto.world/locations/hatton-gardens,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Holland,Holland,text_link_or_hierarchy,Holland,https://grandtheftauto.world/locations/holland,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Lancaster,Lancaster,text_link_or_hierarchy,Lancaster,https://grandtheftauto.world/locations/lancaster,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Lancet,Lancet,text_link_or_hierarchy,Lancet,https://grandtheftauto.world/locations/lancet,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Little Italy,Little Italy,text_link_or_hierarchy,Little Italy,https://grandtheftauto.world/locations/little-italy,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Lower Easton,Lower Easton,text_link_or_hierarchy,Lower Easton,https://grandtheftauto.world/locations/lower-easton,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Middle Park East,Middle Park East,text_link_or_hierarchy,Middle Park East,https://grandtheftauto.world/locations/middle-park-east,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Middle Park West,Middle Park West,text_link_or_hierarchy,Middle Park West,https://grandtheftauto.world/locations/middle-park-west,https://grandtheftauto.world/locations,GrandTheftAuto.World
+North Holland,North Holland,text_link_or_hierarchy,North Holland,https://grandtheftauto.world/locations/north-holland,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Anywhere City,Anywhere City,text_link_or_hierarchy,Anywhere City,https://grandtheftauto.world/locations/anywhere-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Downtown District,Downtown District,text_link_or_hierarchy,Downtown District,https://grandtheftauto.world/locations/downtown-district,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Altamount,Altamount,text_link_or_hierarchy,Altamount,https://grandtheftauto.world/locations/altamount,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Avalon,Avalon,text_link_or_hierarchy,Avalon,https://grandtheftauto.world/locations/avalon,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Flotsam,Flotsam,text_link_or_hierarchy,Flotsam,https://grandtheftauto.world/locations/flotsam,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Fruitbat,Fruitbat,text_link_or_hierarchy,Fruitbat,https://grandtheftauto.world/locations/fruitbat,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Funabashi,Funabashi,text_link_or_hierarchy,Funabashi,https://grandtheftauto.world/locations/funabashi,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Omnitron,Omnitron,text_link_or_hierarchy,Omnitron,https://grandtheftauto.world/locations/omnitron,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Shiroto,Shiroto,text_link_or_hierarchy,Shiroto,https://grandtheftauto.world/locations/shiroto,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Sunnyside,Sunnyside,text_link_or_hierarchy,Sunnyside,https://grandtheftauto.world/locations/sunnyside,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ukita,Ukita,text_link_or_hierarchy,Ukita,https://grandtheftauto.world/locations/ukita,https://grandtheftauto.world/locations,GrandTheftAuto.World
+University,University,text_link_or_hierarchy,University,https://grandtheftauto.world/locations/university,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Zarelli,Zarelli,text_link_or_hierarchy,Zarelli,https://grandtheftauto.world/locations/zarelli,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Industrial District,Industrial District,text_link_or_hierarchy,Industrial District,https://grandtheftauto.world/locations/industrial-district,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Azeri Heights,Azeri Heights,text_link_or_hierarchy,Azeri Heights,https://grandtheftauto.world/locations/azeri-heights,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Bayano,Bayano,text_link_or_hierarchy,Bayano,https://grandtheftauto.world/locations/bayano,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Escobar,Escobar,text_link_or_hierarchy,Escobar,https://grandtheftauto.world/locations/escobar,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Vice City,Vice City,text_link_or_hierarchy,Vice City,https://grandtheftauto.world/locations/vice-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Downtown District · GTA: Vice City Stories,Downtown District · GTA: Vice City Stories,featured_child_card,Downtown District · GTA: Vice City Stories Little Haiti District · GTA: Vice City Stories Little Havana District · GTA: Vice City Stories Ocean Beach District · GTA: Vice City Stories,https://grandtheftauto.world/locations/downtown-vice-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Little Haiti District · GTA: Vice City Stories,Little Haiti District · GTA: Vice City Stories,featured_child_card,Little Haiti District · GTA: Vice City Stories,https://grandtheftauto.world/locations/little-haiti,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Little Havana District · GTA: Vice City Stories,Little Havana District · GTA: Vice City Stories,featured_child_card,Little Havana District · GTA: Vice City Stories,https://grandtheftauto.world/locations/little-havana,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ocean Beach District · GTA: Vice City Stories,Ocean Beach District · GTA: Vice City Stories,featured_child_card,Ocean Beach District · GTA: Vice City Stories,https://grandtheftauto.world/locations/ocean-beach,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Hyman Memorial Stadium,Hyman Memorial Stadium,text_link_or_hierarchy,Hyman Memorial Stadium,https://grandtheftauto.world/locations/hyman-memorial-stadium,https://grandtheftauto.world/locations,GrandTheftAuto.World
+The Greasy Chopper,The Greasy Chopper,text_link_or_hierarchy,The Greasy Chopper,https://grandtheftauto.world/locations/the-greasy-chopper,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Little Cuba,Little Cuba,text_link_or_hierarchy,Little Cuba,https://grandtheftauto.world/locations/little-cuba,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Kaufman Cabs,Kaufman Cabs,text_link_or_hierarchy,Kaufman Cabs,https://grandtheftauto.world/locations/kaufman-cabs,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Phil's Place,Phil's Place,text_link_or_hierarchy,Phil's Place,https://grandtheftauto.world/locations/phils-place,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Print Works,Print Works,text_link_or_hierarchy,Print Works,https://grandtheftauto.world/locations/print-works,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Café Robina,Café Robina,text_link_or_hierarchy,Café Robina,https://grandtheftauto.world/locations/cafe-robina,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Cherry Popper Ice Cream Factory,Cherry Popper Ice Cream Factory,text_link_or_hierarchy,Cherry Popper Ice Cream Factory,https://grandtheftauto.world/locations/cherry-popper-ice-cream-factory,https://grandtheftauto.world/locations,GrandTheftAuto.World
+El Banco Corrupto Grande,El Banco Corrupto Grande,text_link_or_hierarchy,El Banco Corrupto Grande,https://grandtheftauto.world/locations/el-banco-corrupto-grande,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Sunshine Autos,Sunshine Autos,text_link_or_hierarchy,Sunshine Autos,https://grandtheftauto.world/locations/sunshine-autos,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ocean View Hotel,Ocean View Hotel,text_link_or_hierarchy,Ocean View Hotel,https://grandtheftauto.world/locations/ocean-view-hotel,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Pole Position Club,Pole Position Club,text_link_or_hierarchy,Pole Position Club,https://grandtheftauto.world/locations/pole-position-club,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Washington Mall,Washington Mall,text_link_or_hierarchy,Washington Mall,https://grandtheftauto.world/locations/washington-mall,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Prawn Island,Prawn Island,text_link_or_hierarchy,Prawn Island,https://grandtheftauto.world/locations/prawn-island,https://grandtheftauto.world/locations,GrandTheftAuto.World
+InterGlobal Studios,InterGlobal Studios,text_link_or_hierarchy,InterGlobal Studios,https://grandtheftauto.world/locations/interglobal-studios,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Southside Vice City,Southside Vice City,text_link_or_hierarchy,Southside Vice City,https://grandtheftauto.world/locations/southside-vice-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+London,London,text_link_or_hierarchy,London,https://grandtheftauto.world/locations/london,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Angel,Angel,text_link_or_hierarchy,Angel,https://grandtheftauto.world/locations/angel,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Battersea,Battersea,text_link_or_hierarchy,Battersea,https://grandtheftauto.world/locations/battersea,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Bermondsey,Bermondsey,text_link_or_hierarchy,Bermondsey,https://grandtheftauto.world/locations/bermondsey,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Bow,Bow,text_link_or_hierarchy,Bow,https://grandtheftauto.world/locations/bow,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Brixton,Brixton,text_link_or_hierarchy,Brixton,https://grandtheftauto.world/locations/brixton,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Camberwell,Camberwell,text_link_or_hierarchy,Camberwell,https://grandtheftauto.world/locations/camberwell,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Camden Town,Camden Town,text_link_or_hierarchy,Camden Town,https://grandtheftauto.world/locations/camden-town,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Chelsea,Chelsea,text_link_or_hierarchy,Chelsea,https://grandtheftauto.world/locations/chelsea,https://grandtheftauto.world/locations,GrandTheftAuto.World
+City of London,City of London,text_link_or_hierarchy,City of London,https://grandtheftauto.world/locations/city-of-london,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Mile End,Mile End,text_link_or_hierarchy,Mile End,https://grandtheftauto.world/locations/mile-end,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Soho,Soho,text_link_or_hierarchy,Soho,https://grandtheftauto.world/locations/soho,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Southwark,Southwark,text_link_or_hierarchy,Southwark,https://grandtheftauto.world/locations/southwark,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Westminster,Westminster,text_link_or_hierarchy,Westminster,https://grandtheftauto.world/locations/westminster,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Hyde Park,Hyde Park,text_link_or_hierarchy,Hyde Park,https://grandtheftauto.world/locations/hyde-park,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ambrosia,Ambrosia,featured_location_card,Ambrosia,https://grandtheftauto.world/locations/ambrosia,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Grassrivers,Grassrivers,featured_location_card,Grassrivers Leonida Keys,https://grandtheftauto.world/locations/grassrivers,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Leonida Keys,Leonida Keys,featured_location_card,Grassrivers Leonida Keys,https://grandtheftauto.world/locations/leonida-keys,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Leonida,Leonida,text_link_or_hierarchy,Leonida,https://grandtheftauto.world/locations/leonida,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Port Gellhorn Region · GTA VI,Port Gellhorn Region · GTA VI,featured_child_card,Port Gellhorn Region · GTA VI,https://grandtheftauto.world/locations/port-gellhorn,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Mount Kalaga National Park Landmark · GTA VI,Mount Kalaga National Park Landmark · GTA VI,featured_child_card,Mount Kalaga National Park Landmark · GTA VI,https://grandtheftauto.world/locations/mount-kalaga,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Allied Crystal sugar refinery,Allied Crystal sugar refinery,text_link_or_hierarchy,Allied Crystal sugar refinery,https://grandtheftauto.world/locations/allied-crystal-sugar-refinery,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Gambit Bay,Gambit Bay,text_link_or_hierarchy,Gambit Bay,https://grandtheftauto.world/locations/gambit-bay,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Lake Leonida,Lake Leonida,text_link_or_hierarchy,Lake Leonida,https://grandtheftauto.world/locations/lake-leonida,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Stockyard,Stockyard,text_link_or_hierarchy,Stockyard,https://grandtheftauto.world/locations/stockyard,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Watson Bay,Watson Bay,text_link_or_hierarchy,Watson Bay,https://grandtheftauto.world/locations/watson-bay,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Leonida Penitentiary,Leonida Penitentiary,text_link_or_hierarchy,Leonida Penitentiary,https://grandtheftauto.world/locations/leonida-penitentiary,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Alderney,Alderney,text_link_or_hierarchy,Alderney,https://grandtheftauto.world/locations/alderney,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Alderney City District · GTA IV,Alderney City District · GTA IV,featured_child_card,Alderney City District · GTA IV,https://grandtheftauto.world/locations/alderney-city,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Acter,Acter,text_link_or_hierarchy,Acter,https://grandtheftauto.world/locations/acter,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Acter Industrial Park,Acter Industrial Park,text_link_or_hierarchy,Acter Industrial Park,https://grandtheftauto.world/locations/acter-industrial-park,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Berchem,Berchem,text_link_or_hierarchy,Berchem,https://grandtheftauto.world/locations/berchem,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Leftwood,Leftwood,text_link_or_hierarchy,Leftwood,https://grandtheftauto.world/locations/leftwood,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Normandy,Normandy,text_link_or_hierarchy,Normandy,https://grandtheftauto.world/locations/normandy,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Port Tudor,Port Tudor,text_link_or_hierarchy,Port Tudor,https://grandtheftauto.world/locations/port-tudor,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Tudor,Tudor,text_link_or_hierarchy,Tudor,https://grandtheftauto.world/locations/tudor,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Westdyke,Westdyke,text_link_or_hierarchy,Westdyke,https://grandtheftauto.world/locations/westdyke,https://grandtheftauto.world/locations,GrandTheftAuto.World
+North Yankton,North Yankton,text_link_or_hierarchy,North Yankton,https://grandtheftauto.world/locations/north-yankton,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Ludendorff,Ludendorff,text_link_or_hierarchy,Ludendorff,https://grandtheftauto.world/locations/ludendorff,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Cayo Perico,Cayo Perico,text_link_or_hierarchy,Cayo Perico,https://grandtheftauto.world/locations/cayo-perico,https://grandtheftauto.world/locations,GrandTheftAuto.World
+Manchester,Manchester,text_link_or_hierarchy,Manchester,https://grandtheftauto.world/locations/manchester,https://grandtheftauto.world/locations,GrandTheftAuto.World

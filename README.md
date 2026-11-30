@@ -2,7 +2,7 @@
 
 A Python-based data analysis and visualization project exploring five areas of the Grand Theft Auto (GTA) universe: characters, vehicles, weapons, missions, and locations.
 
-The project uses data cleaning, exploratory data analysis (EDA), statistical analysis, and visualization to identify patterns, distributions, and relationships within the collected datasets.
+The project applies data cleaning, exploratory data analysis (EDA), statistical analysis, and visualization to identify patterns, distributions, and relationships across the collected datasets.
 
 ## Project Overview
 
@@ -36,7 +36,7 @@ The analysis covers:
 | Missions | Mission information and related attributes | 409 |
 | Locations | Collected GTA locations and metadata | 126 |
 
-**Dataset note:** These datasets represent collected records, not necessarily the complete inventory of the GTA franchise. In particular, the location dataset contains 126 collected records and should not be treated as a comprehensive list of all GTA locations.
+**Dataset note:** These counts represent collected records, not necessarily the complete inventory of the GTA franchise. The location dataset contains 126 collected records and should not be treated as a comprehensive list of all GTA locations.
 
 ## Technologies Used
 
@@ -52,7 +52,7 @@ The analysis covers:
 ## Project Structure
 
 ```text
-CodeAlpha_Data_Visualization/
+GTA-Universe-Analytics/
 │
 ├── data/
 │   ├── raw/
@@ -72,32 +72,20 @@ CodeAlpha_Data_Visualization/
 │       ├── gta_missions_final.csv
 │       ├── gta_missions_final.xlsx
 │       ├── gta_locations_final.csv
-│       ├── gta_locations_final.xlsx
-│       └── weapons_final_reviewed.csv
+│       └── gta_locations_final.xlsx
 │
 ├── notebooks/
 │   ├── 01_vehicle_analysis_final.ipynb
 │   ├── 02_weapons_final_analysis.ipynb
 │   ├── 03_characters_final_analysis.ipynb
 │   ├── 04_missions_final_analysis.ipynb
-│   ├── 05_locations_final_analysis.ipynb
-│   ├── archive/
-│   └── .ipynb_checkpoints/
+│   └── 05_locations_final_analysis.ipynb
 │
 ├── visualizations/
-│   └── [15 interactive vehicle-analysis HTML charts]
+│   └── 15 interactive vehicle-analysis HTML charts
 │
 ├── scripts/
 │   └── test_libraries.py
-│
-├── src/
-│   ├── analysis/
-│   ├── data_cleaning/
-│   └── data_collection/
-│
-├── dashboard/
-├── reports/
-├── assets/
 │
 ├── requirements.txt
 ├── .gitignore
@@ -109,9 +97,11 @@ CodeAlpha_Data_Visualization/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd CodeAlpha_Data_Visualization
+git clone <YOUR_REPOSITORY_URL>
+cd GTA-Universe-Analytics
 ```
+
+Replace `<YOUR_REPOSITORY_URL>` with the repository's HTTPS URL from GitHub.
 
 ### 2. Create a virtual environment
 
@@ -139,20 +129,20 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open the `notebooks` directory and select the analysis notebook you want to explore.
+Open the `notebooks/` directory and select the analysis notebook you want to explore.
 
 ## Visualizations
 
-The project currently includes **15 interactive Plotly HTML visualizations** generated from the vehicle dataset.
+The project includes **15 interactive Plotly HTML visualizations** generated from the vehicle dataset.
 
 These visualizations cover:
 
-- Vehicle speed and performance comparisons
-- Vehicle price distributions
-- Engine and drive-type comparisons
-- Vehicle correlation analysis
-- Vehicle weight and speed relationships
-- Acceleration and braking comparisons
+- Vehicle speed and performance comparisons.
+- Vehicle price distributions.
+- Engine and drive-type comparisons.
+- Vehicle correlation analysis.
+- Vehicle weight and speed relationships.
+- Acceleration and braking comparisons.
 
 The HTML files are available in the `visualizations/` directory and can be opened directly in a web browser.
 
@@ -183,7 +173,7 @@ The HTML files are available in the `visualizations/` directory and can be opene
 - Dataset coverage depends on the collected source material.
 - The location dataset contains 126 records and is not a complete location inventory.
 - Interactive dashboard development is not yet implemented.
-- Reusable modules in the `src/` directory are planned but not yet implemented.
+- Reusable Python modules are planned but not yet implemented.
 - Saved interactive HTML visualizations currently focus on vehicle analysis.
 
 ## Acknowledgements

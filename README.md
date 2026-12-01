@@ -82,9 +82,10 @@ GTA-Universe-Analytics/
 │   └── 05_locations_final_analysis.ipynb
 │
 ├── visualizations/
-│   └── 15 interactive vehicle-analysis HTML charts
+│   └── 62 interactive HTML charts across vehicles, weapons, characters, missions, and locations
 │
 ├── scripts/
+│   ├── export_insight_charts.py
 │   └── test_libraries.py
 │
 ├── requirements.txt
@@ -92,16 +93,16 @@ GTA-Universe-Analytics/
 └── README.md
 ```
 
+The weapons analysis reads `data/processed/gta_weapons_final.csv`, which is tracked in the repository. The separate `weapons_final_reviewed.csv` file is not required to run the notebook.
+
 ## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd GTA-Universe-Analytics
+git clone https://github.com/nimbareshhruti08/gta-universe-analytics.git
+cd gta-universe-analytics
 ```
-
-Replace `<YOUR_REPOSITORY_URL>` with the repository's HTTPS URL from GitHub.
 
 ### 2. Create a virtual environment
 
@@ -129,11 +130,11 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open the `notebooks/` directory and select the analysis notebook you want to explore.
+Open any notebook in `notebooks/`. The analysis notebooks resolve project data paths whether the Jupyter server is started from the repository root or the `notebooks/` directory.
 
 ## Visualizations
 
-The project includes **15 interactive Plotly HTML visualizations** generated from the vehicle dataset.
+The project includes **62 interactive Plotly HTML visualizations** across vehicles, characters, weapons, missions, and locations: 15 vehicle charts, 10 character charts, 12 weapon charts, 13 mission charts, and 12 location charts.
 
 These visualizations cover:
 
@@ -143,8 +144,12 @@ These visualizations cover:
 - Vehicle correlation analysis.
 - Vehicle weight and speed relationships.
 - Acceleration and braking comparisons.
+- Character role, recurrence, appearance consistency, description coverage, and metadata patterns.
+- Weapon categories, recurrence, appearance type, year labels, description availability, and review status.
+- Mission distribution by game and type, description and reward coverage, protagonists, givers, and chapters.
+- Location coverage by game, listing type, category, name patterns, profile links, and source metadata.
 
-The HTML files are available in the `visualizations/` directory and can be opened directly in a web browser.
+The HTML files are available in the `visualizations/` directory and can be opened directly in a web browser. Run each analysis notebook to refresh its charts.
 
 ## Project Status
 
@@ -157,14 +162,12 @@ The HTML files are available in the `visualizations/` directory and can be opene
 - Five final Jupyter analysis notebooks.
 - Five processed CSV exports.
 - Five processed Excel exports.
-- Fifteen interactive vehicle-analysis visualizations.
+- Sixty-two interactive visualizations across all five datasets.
 - Dependency and environment configuration.
 
 ### Future Improvements
 
-- Build an interactive analytics dashboard.
 - Create a consolidated project report.
-- Add saved visualizations for the remaining datasets.
 - Expand and further validate the location dataset.
 - Develop reusable Python modules for analysis and data processing.
 
@@ -172,7 +175,6 @@ The HTML files are available in the `visualizations/` directory and can be opene
 
 - Dataset coverage depends on the collected source material.
 - The location dataset contains 126 records and is not a complete location inventory.
-- Interactive dashboard development is not yet implemented.
 - Reusable Python modules are planned but not yet implemented.
 - Saved interactive HTML visualizations currently focus on vehicle analysis.
 
